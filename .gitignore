@@ -1,0 +1,55 @@
+# --- Project Specific ---
+extras/
+.DS_Store
+Thumbs.db
+
+# --- Java / Spring Boot (api/) ---
+api/HELP.md
+api/target/
+api/build/
+api/.gradle/
+api/bin/
+api/*.jar
+api/*.war
+# Ignore local environment configs
+api/src/main/resources/application-local.properties
+
+# --- React / Node (client/) ---
+client/node_modules/
+client/dist/
+client/build/
+client/.env.local
+client/.env.development.local
+client/.env.test.local
+client/.env.production.local
+client/npm-debug.log*
+client/yarn-debug.log*
+client/yarn-error.log*
+
+# --- IDE Specific ---
+api/.idea/
+api/*.iws
+api/*.iml
+api/*.ipr
+
+### VS Code ###
+/client/.vscode/
+
+### STS ###
+api/.apt_generated
+api/.classpath
+api/.factorypath
+api/.project
+api/.settings
+api/.springBeans
+api/.sts4-cache
+
+### NetBeans ###
+api/nbproject/private/
+api/nbbuild/
+api/dist/
+api/nbdist/
+api/.nb-gradle/
+api/build/
+!**/src/main/**/build/
+!**/src/test/**/build/

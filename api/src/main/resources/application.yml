@@ -1,0 +1,24 @@
+spring.application.name: maintenance-manager-api
+
+# Database Connection
+spring.datasource.url: jdbc:postgresql://postgres:5432/${DB_NAME}
+spring.datasource.username: ${DB_USER}
+spring.datasource.password: ${DB_PASSWORD}
+
+# Flyway Settings
+spring.flyway.enabled: true
+spring.flyway.database: postgresql
+spring.flyway.default-schema: mm
+spring.flyway.create-schema: true
+
+# JPA Settings
+spring.jpa.show-sql: true
+spring.jpa.properties.hibernate.dialect: org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.properties.hibernate.default_schema: mm
+spring.jpa.hibernate.ddl-auto: validate
+spring.jpa.properties.hibernate.multiTenancy: DISCRIMINATOR
+
+server.servlet.context-path: /api
+
+logging.level.org.springframework.security: DEBUG
+logging.level.org.hibernate.orm.tokens: DEBUG

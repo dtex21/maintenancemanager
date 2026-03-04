@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-reverse-engineering PUBLIC "-//Hibernate/Hibernate Reverse Engineering DTD 3.0//EN" "http://hibernate.org/dtd/hibernate-reverse-engineering-3.0.dtd">
+
+<hibernate-reverse-engineering>
+	<schema-selection match-schema="mm" />
+	<type-mapping>
+		<sql-type jdbc-type="OTHER" name="uuid" not-null="true"
+			hibernate-type="org.hibernate.type.PostgresUUIDType" />
+	</type-mapping>
+	<table-filter match-name="flyway_schema_history" exclude="true" />
+	<table name="addresses" class="com.dtex.maintenancemanager.models.Address"></table>
+	<table name="assets" class="com.dtex.maintenancemanager.models.Asset"></table>
+	<table name="customers" class="com.dtex.maintenancemanager.models.Customer"></table>
+	<table name="files" class="com.dtex.maintenancemanager.models.File"></table>
+	<table name="items" class="com.dtex.maintenancemanager.models.Item"></table>
+	<table name="permissions"
+		class="com.dtex.maintenancemanager.models.Permission"></table>
+	<table name="purchase_orders"
+		class="com.dtex.maintenancemanager.models.PurchaseOrder"></table>
+	<table name="requests" class="com.dtex.maintenancemanager.models.Request"></table>
+	<table name="roles" class="com.dtex.maintenancemanager.models.Role"></table>
+	<table name="tenants" class="com.dtex.maintenancemanager.models.Tenant"></table>
+	<table name="users" class="com.dtex.maintenancemanager.models.User"></table>
+	<table name="work_orders"
+		class="com.dtex.maintenancemanager.models.WorkOrder"></table>
+	<table name="request_files"
+		class="com.dtex.maintenancemanager.models.RequestFiles"></table>
+	<table name="role_permissions"
+		class="com.dtex.maintenancemanager.models.RolePermissions"></table>
+	<table name="tenant_users"
+		class="com.dtex.maintenancemanager.models.TenantUsers"></table>
+	<table name="user_roles"
+		class="com.dtex.maintenancemanager.models.UserRoles"></table>
+	<table name="work_orders_files"
+		class="com.dtex.maintenancemanager.models.WorkOrderFiles"></table>
+	<table name="work_orders_purchase_order_short_ids"
+		class="com.dtex.maintenancemanager.models.WorkOrdersPurchaseOrderIds"></table>
+	<table name="work_orders_workers"
+		class="com.dtex.maintenancemanager.models.WorkOrdersWorkers"></table>
+</hibernate-reverse-engineering>
